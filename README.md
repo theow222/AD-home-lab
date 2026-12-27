@@ -225,7 +225,6 @@ I documented the installation process, technical configuration, and what I learn
 
 | Document | Description |
 |:--|:--|
-| [Setup Guide](documentation/setup-guide.md) | Installation and initial lab configuration |
 | [Technical Configuration](documentation/technical-configuration.md) | Active Directory, networking, security, and service configurations |
 | [Project Reflection](documentation/project-reflection.md) | Challenges, troubleshooting, and lessons learned |
 
